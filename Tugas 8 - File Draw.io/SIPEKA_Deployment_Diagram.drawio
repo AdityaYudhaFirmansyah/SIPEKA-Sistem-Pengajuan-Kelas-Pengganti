@@ -1,0 +1,174 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Deployment Diagram" id="FcjjZvvH1lLYR0rCq8FL">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lZ_tvYqyG95b561zLHfB-1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;align=center;fontSize=32;" value="&lt;b&gt;&lt;font&gt;DEPLOYMENT DIAGRAM – SIPEKA&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="550" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-2" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=14;verticalAlign=top;spacingTop=6;fontSize=15;strokeWidth=2;fillColor=#ffffff;" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Client Device&lt;/b&gt;&lt;br&gt;(Dosen / Admin)" vertex="1">
+          <mxGeometry height="210" width="210" x="40" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="&lt;br&gt;&lt;b&gt;Web Browser&lt;/b&gt;&lt;br&gt;(Chrome, Firefox, Edge)" vertex="1">
+          <mxGeometry height="70" width="170" x="68" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=1.5;fillColor=#ffffff;dashed=1;" value="Mobile Browser" vertex="1">
+          <mxGeometry height="50" width="170" x="68" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-5" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=14;verticalAlign=top;spacingTop=6;fontSize=15;strokeWidth=2;fillColor=#ffffff;" value="&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Jaringan Kampus / Internet&lt;/b&gt;" vertex="1">
+          <mxGeometry height="110" width="150" x="417" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-6" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=14;verticalAlign=top;spacingTop=6;fontSize=15;strokeWidth=2;fillColor=#ffffff;" value="&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Application Server&lt;/b&gt;&lt;br&gt;(Docker Host)" vertex="1">
+          <mxGeometry height="360" width="470" x="723" y="129" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=1.5;fillColor=#ffffff;verticalAlign=top;spacingTop=6;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Web Container&lt;/b&gt;&lt;br&gt;(PHP 8.2 + Apache)" vertex="1">
+          <mxGeometry height="134" width="430" x="750" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=1.5;fillColor=#ffffff;dashed=1;" value="&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;SIPEKA&lt;/b&gt;&lt;br&gt;(Pengajuan, Admin AI, Impor CSV, Email)" vertex="1">
+          <mxGeometry height="50" width="390" x="763" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=1.5;fillColor=#ffffff;dashed=1;verticalAlign=top;spacingTop=6;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Mailpit Container (pengujian)&lt;/b&gt;&lt;br&gt;SMTP 1025 · Web UI 8025" vertex="1">
+          <mxGeometry height="90" width="430" x="750" y="384" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-10" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=14;verticalAlign=top;spacingTop=6;fontSize=15;strokeWidth=2;fillColor=#ffffff;" value="&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Database Server&lt;/b&gt;&lt;br&gt;(Container db)" vertex="1">
+          <mxGeometry height="170" width="250" x="723" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="&amp;lt;&amp;lt;database&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;MySQL 8.0&lt;/b&gt;&lt;br&gt;(Pengajuan, Jadwal, User, Log)" vertex="1">
+          <mxGeometry height="70" width="210" x="750" y="696" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-12" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=14;verticalAlign=top;spacingTop=6;fontSize=15;strokeWidth=2;fillColor=#ffffff;" value="&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;SMTP Server (Eksternal)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="170" width="260" x="1023" y="606" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Layanan SMTP&lt;/b&gt;&lt;br&gt;(Gmail / Brevo)" vertex="1">
+          <mxGeometry height="70" width="220" x="1050" y="691" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-14" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=14;verticalAlign=top;spacingTop=6;fontSize=15;strokeWidth=2;fillColor=#ffffff;" value="&amp;lt;&amp;lt;node&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;LLM Service&lt;/b&gt;&lt;br&gt;(Opsional)" vertex="1">
+          <mxGeometry height="300" width="250" x="1350" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=1.5;fillColor=#ffffff;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Gemini API&lt;/b&gt;&lt;br&gt;(Cloud)" vertex="1">
+          <mxGeometry height="100" width="210" x="1377" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;strokeWidth=1.5;fillColor=#ffffff;dashed=1;" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;br&gt;&lt;b&gt;Ollama&lt;/b&gt;&lt;br&gt;(LLM Lokal)" vertex="1">
+          <mxGeometry height="100" width="210" x="1377" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-17" edge="1" parent="1" source="lZ_tvYqyG95b561zLHfB-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeWidth=1.5;fontSize=15;labelBackgroundColor=#ffffff;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5000;entryDx=0;entryDy=0;" target="lZ_tvYqyG95b561zLHfB-5" value="HTTP / HTTPS&lt;br&gt;(80 / 443)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-18" edge="1" parent="1" source="lZ_tvYqyG95b561zLHfB-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeWidth=1.5;fontSize=15;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=7;entryX=0.003;entryY=0.38;entryDx=0;entryDy=0;entryPerimeter=0;exitPerimeter=0;" target="lZ_tvYqyG95b561zLHfB-6" value="HTTP / HTTPS&lt;br&gt;(80 / 443)">
+          <mxGeometry relative="1" x="-0.0077" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+            <mxPoint x="535" y="265.5" as="sourcePoint" />
+            <mxPoint x="680" y="272.496" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-19" edge="1" parent="1" source="lZ_tvYqyG95b561zLHfB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeWidth=1.5;fontSize=15;labelBackgroundColor=#ffffff;exitX=0.2660;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="lZ_tvYqyG95b561zLHfB-10" value="TCP&lt;br&gt;(3306)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-20" edge="1" parent="1" source="lZ_tvYqyG95b561zLHfB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeWidth=1.5;fontSize=15;labelBackgroundColor=#ffffff;dashed=1;exitX=0.9149;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="lZ_tvYqyG95b561zLHfB-12" value="SMTP STARTTLS&lt;br&gt;(587)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-21" edge="1" parent="1" source="lZ_tvYqyG95b561zLHfB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeWidth=1.5;fontSize=15;labelBackgroundColor=#ffffff;dashed=1;exitX=1.0000;exitY=0.5000;exitDx=0;exitDy=0;entryX=0.0000;entryY=0.5000;entryDx=0;entryDy=0;" target="lZ_tvYqyG95b561zLHfB-14" value="HTTPS (443) /&lt;br&gt;HTTP (11434)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-22" edge="1" parent="1" source="lZ_tvYqyG95b561zLHfB-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;strokeWidth=1.5;fontSize=15;labelBackgroundColor=#ffffff;dashed=1;exitX=0.5000;exitY=1.0000;exitDx=0;exitDy=0;entryX=0.5000;entryY=0.0000;entryDx=0;entryDy=0;" target="lZ_tvYqyG95b561zLHfB-9" value="SMTP (1025)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-23" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="330" width="400" x="40" y="419" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-24" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value="&lt;b&gt;KETERANGAN&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="200" x="58" y="431" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-25" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;size=8;strokeWidth=2;fillColor=#ffffff;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="32" width="46" x="62" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-26" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;verticalAlign=middle;" value="Node (Perangkat Fisik / Virtual)" vertex="1">
+          <mxGeometry height="36" width="300" x="130" y="464" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-27" parent="1" style="rounded=0;html=1;strokeWidth=1.5;fillColor=#ffffff;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="32" width="46" x="62" y="519" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-28" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;verticalAlign=middle;" value="Execution Environment (Lingkungan Eksekusi)" vertex="1">
+          <mxGeometry height="36" width="300" x="130" y="519" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-29" parent="1" style="rounded=0;html=1;strokeWidth=1.5;fillColor=#ffffff;dashed=1;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="32" width="46" x="62" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-30" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;verticalAlign=middle;" value="Artifact (Aplikasi / File)" vertex="1">
+          <mxGeometry height="36" width="300" x="130" y="574" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-31" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=1.5;fontSize=15;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="62" y="645" as="sourcePoint" />
+            <mxPoint x="110" y="645" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-32" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;verticalAlign=middle;" value="Communication Path (Jalur Komunikasi)" vertex="1">
+          <mxGeometry height="36" width="300" x="130" y="629" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-33" edge="1" parent="1" style="endArrow=none;html=1;strokeWidth=1.5;dashed=1;fontSize=15;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="62" y="700" as="sourcePoint" />
+            <mxPoint x="110" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-34" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;verticalAlign=middle;" value="Dependency / Uses (Ketergantungan)" vertex="1">
+          <mxGeometry height="36" width="300" x="130" y="684" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-35" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#ffffff;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="310" width="700" x="40" y="809" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-36" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value="&lt;b&gt;DESKRIPSI DEPLOYMENT&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="300" x="58" y="819" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-37" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value="&lt;ol style=&quot;margin:0;padding-left:20px&quot;&gt;&lt;li style=&quot;margin-bottom:5px&quot;&gt;Dosen dan admin mengakses SIPEKA lewat browser (desktop atau mobile) melalui jaringan kampus atau Internet dengan protokol HTTP/HTTPS.&lt;/li&gt;&lt;li style=&quot;margin-bottom:5px&quot;&gt;Permintaan diterima Web Container (PHP 8.2 + Apache) pada Application Server yang dijalankan dengan Docker Compose.&lt;/li&gt;&lt;li style=&quot;margin-bottom:5px&quot;&gt;Aplikasi terhubung ke Database Server (MySQL 8.0) lewat TCP port 3306 untuk menyimpan data pengajuan, jadwal, pengguna, dan log.&lt;/li&gt;&lt;li style=&quot;margin-bottom:5px&quot;&gt;Email notifikasi dikirim lewat SMTP STARTTLS (port 587) ke Gmail atau Brevo; saat pengujian, email ditangkap Mailpit (port 1025, UI port 8025).&lt;/li&gt;&lt;li style=&quot;margin-bottom:5px&quot;&gt;Untuk chat Admin AI, aplikasi memanggil Gemini API (HTTPS 443) atau Ollama lokal (port 11434); bila keduanya tidak tersedia, sistem memakai mode kata kunci.&lt;/li&gt;&lt;li style=&quot;margin-bottom:5px&quot;&gt;Kredensial SMTP, kunci LLM, dan basis data disimpan pada berkas .env di Application Server (tidak ikut repositori).&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="254" width="665" x="58" y="845" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-38" parent="1" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;fillColor=#ffffff;fontSize=15;" value="" vertex="1">
+          <mxGeometry height="310" width="620" x="770" y="809" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-39" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value="&lt;b&gt;SPESIFIKASI NODE&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="300" x="788" y="819" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-40" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value="&lt;b&gt;Client Device&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="788" y="851" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-41" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value=": Laptop/smartphone pengguna yang menjalankan browser." vertex="1">
+          <mxGeometry height="30" width="400" x="940" y="851" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-42" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value="&lt;b&gt;Internet&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="788" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-43" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value=": Jaringan kampus atau Internet sebagai jalur akses." vertex="1">
+          <mxGeometry height="30" width="400" x="940" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-44" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value="&lt;b&gt;Application Server&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="788" y="919" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-45" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value=": Docker host: Web Container (PHP 8.2 + Apache) dan Mailpit." vertex="1">
+          <mxGeometry height="30" width="440" x="940" y="919" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-46" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value="&lt;b&gt;Database Server&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="788" y="953" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-47" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value=": MySQL 8.0 untuk data aplikasi (container db)." vertex="1">
+          <mxGeometry height="30" width="400" x="940" y="953" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-48" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value="&lt;b&gt;SMTP Server&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="788" y="987" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-49" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value=": Layanan email eksternal (Gmail / Brevo) untuk notifikasi." vertex="1">
+          <mxGeometry height="30" width="400" x="940" y="987" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-50" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value="&lt;b&gt;LLM Service&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="788" y="1021" as="geometry" />
+        </mxCell>
+        <mxCell id="lZ_tvYqyG95b561zLHfB-51" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=15;" value=": Gemini API (cloud) atau Ollama (lokal), opsional." vertex="1">
+          <mxGeometry height="30" width="400" x="940" y="1021" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
